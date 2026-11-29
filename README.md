@@ -1,3 +1,5 @@
+[![Evals as a Merge Gate: the first slide](slides/cover.png)](https://claude.ai/artifact/WseqEVp1CwuW5SGxXyfJ3U#s1)
+
 # Evals as a Merge Gate
 
 Hands-on workshop: test your skills, agents and workflows the way you test code.
@@ -8,8 +10,6 @@ Vitest runs the test. The test reads what the agent really did, and compares it 
 ## Slides
 
 Follow the workshop with the slides: **[open the presentation](https://claude.ai/artifact/WseqEVp1CwuW5SGxXyfJ3U#s1)**. An offline copy is in [`slides/evals-merge-gate.html`](slides/evals-merge-gate.html): open it in a browser.
-
-[![Evals as a Merge Gate: the first slide](slides/cover.png)](https://claude.ai/artifact/WseqEVp1CwuW5SGxXyfJ3U#s1)
 
 ## Setup
 
