@@ -9,7 +9,7 @@ Vitest runs the test. The test reads what the agent really did, and compares it 
 
 ## Slides
 
-Follow the workshop with the slides: **[open the presentation](https://burnjohn.github.io/evals-workshop/slides/evals-merge-gate.html)**. An offline copy is in [`slides/evals-merge-gate.html`](slides/evals-merge-gate.html): open it in a browser.
+Follow the workshop with the slides: **[open the presentation](https://burnjohn.github.io/evals-workshop/slides/evals-merge-gate.html)**. It is one self-contained file, [`slides/evals-merge-gate.html`](slides/evals-merge-gate.html): download it to show it offline.
 
 ## Setup
 
