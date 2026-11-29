@@ -5,6 +5,12 @@ Vitest runs the test. The test reads what the agent really did, and compares it 
 
 **Every run is real.** `npm test` starts Claude Code on Haiku with the plugin in `plugin/` as it is on your disk, on every case, and checks what it did. It uses your Claude Code login: no API key. Change a skill, run it again, see it go red.
 
+## Slides
+
+Follow the workshop with the slides: **[open the presentation](https://claude.ai/artifact/WseqEVp1CwuW5SGxXyfJ3U#s1)**. An offline copy is in [`slides/evals-merge-gate.html`](slides/evals-merge-gate.html): open it in a browser.
+
+[![Evals as a Merge Gate: the first slide](slides/cover.png)](https://claude.ai/artifact/WseqEVp1CwuW5SGxXyfJ3U#s1)
+
 ## Setup
 
 1. **Use this template → Create a new repository.** Tick **Include all branches**.
